@@ -1,0 +1,11 @@
+*.psf
+*.ahdlSimDB
+*.sdb
+*.log
+*.mt0
+*.pa0
+.cadence/
+simulation/
+__pycache__/
+*.pyc
+*.tmp
